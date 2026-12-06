@@ -4,10 +4,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Which veto is your body running? · Creating Through Energy</title>
-<meta name="description" content="If you've done the work and still feel one step away, you don't have a discipline problem. Your body has been voting no. Three minutes to see which of the three ways is yours.">
+<meta name="description" content="On paper, you've made it, and part of you still braces for it all to fall apart. That isn't a discipline problem. Three minutes to see which of three vetoes your body is running.">
 <link rel="canonical" href="https://www.creatingthroughenergy.com/quiz/">
 <meta property="og:title" content="Which veto is your body running?">
-<meta property="og:description" content="If you've done the work and still feel one step away, you don't have a discipline problem. Your body has been voting no. Three minutes to see which of the three ways is yours.">
+<meta property="og:description" content="On paper, you've made it, and part of you still braces for it all to fall apart. That isn't a discipline problem. Three minutes to see which of three vetoes your body is running.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.creatingthroughenergy.com/quiz/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='42' fill='%23C98F4E'/%3E%3Ccircle cx='50' cy='50' r='20' fill='%23F6F1E7'/%3E%3C/svg%3E">
@@ -119,7 +119,7 @@ p { margin: 0; }
 }
 .choice:hover { border-color: var(--gold); background: rgba(200, 175, 120, .13); }
 .choice[aria-pressed="true"] { background: var(--gold); border-color: var(--gold); color: var(--midnight); }
-.choice:focus-visible, .btn:focus-visible, .chip:focus-visible, .back:focus-visible, .preview summary:focus-visible {
+.choice:focus-visible, .btn:focus-visible, .chip:focus-visible, .back:focus-visible, .skip:focus-visible, .textlink:focus-visible, .preview summary:focus-visible {
   outline: 2px solid var(--gold-bright);
   outline-offset: 3px;
 }
@@ -154,6 +154,10 @@ p { margin: 0; }
   justify-self: start;
 }
 .back:hover { color: var(--ivory); text-decoration: underline; }
+.skip { font: inherit; font-size: .95rem; color: var(--muted); background: none; border: 0; padding: .2rem 0; cursor: pointer; justify-self: start; text-decoration: underline; text-underline-offset: 3px; }
+.skip:hover { color: var(--ivory); }
+.offer .textlink { color: var(--gold); text-underline-offset: 3px; }
+.offer .small { font-size: 1rem; color: var(--muted); }
 
 /* the out-loud sentence */
 .saywrap { position: relative; isolation: isolate; padding-block: 1.6rem; }
@@ -267,45 +271,47 @@ p { margin: 0; }
     resetEnd: 0,            // optional stop time in seconds; 0 plays the whole video. Not needed now that the video itself is cut
     resetUrl: "https://www.creatingthroughenergy.com/reset/",   // the standalone Reset page, with the same stop time
     embedVideo: true,      // true on the live page: the Reset plays right on the result. Previews cannot embed video, so they link to it
-    blueprintUrl: "https://www.creatingthroughenergy.com/blueprint/",   // the live Safety Blueprint sales page; the visitor's veto is added as #visibility, #loyalty or #ease
-    callUrl: "https://go.creatingthroughenergy.com/wfs"   // the WFS opt-in: they register for the training (so they get the GHL follow-up), watch, then the booking form unlocks under the video
+    thermostatUrl: "https://thermostat.creatingthroughenergy.com/",   // the $27 Income Thermostat Reset; ?veto=visibility, loyalty or ease is added so the page greets them by veto
+    applyUrl: "https://www.creatingthroughenergy.com/apply/"   // the call application ($5,000 to $8,000 named); name, email and veto are handed over through this browser's storage, never the address bar
   };
 
   /* ---------- the questions ---------- */
   var SCORED = [
-    { q: "You’ve finished something you’re proud of. A program, a piece of writing, an offer. What happens next?",
-      a: { V: "It needs one more pass before anyone sees it.",
+    { q: "You’ve finished something you’re proud of: a program, a piece of writing, an offer. What happens next?",
+      a: { V: "I decide it needs one more pass before anyone sees it.",
            L: "I play it down around the people closest to me.",
-           E: "It came together too easily, so I don’t trust it." } },
-    { q: "A month goes better than you expected. Money comes in without a fight. What’s your first private reaction?",
+           E: "It came together too easily, so I don’t quite trust it." } },
+    { q: "A month goes better than you expected, and the money comes in without a fight. What’s your first private reaction?",
       a: { V: "I’d rather nobody knew.",
            L: "I think of someone I love who’s struggling, and the good feeling fades.",
-           E: "I hold my breath and wait for the other shoe." } },
-    { q: "You’re about to say your price out loud. Or ask for the raise.",
-      a: { V: "My throat tightens. I’d rather put it in an email.",
+           E: "I hold my breath and wait for the other shoe to drop." } },
+    { q: "A client cancels. Or a customer leaves, or someone you count on says no. In the first few minutes, what goes through you?",
+      a: { V: "I wonder what they’re saying about me now.",
+           L: "I feel guilty, like maybe I was charging too much anyway.",
+           E: "I’m sure it’s the start of more leaving, so I get to work fixing it." } },
+    { q: "You’re about to say your price out loud, or ask for the raise.",
+      a: { V: "My throat tightens, and I’d rather put it in an email.",
            L: "I think of someone I love who could never pay that, and the number comes down.",
-           E: "I add more to the offer until it feels like I’ve earned it." } },
-    { q: "You want something just for you. It isn’t cheap, and you can afford it.",
-      a: { V: "I’d buy it, and hope nobody notices.",
-           L: "I talk myself out of it, then spend the same on someone else.",
-           E: "I tell myself I’ll get it once I’ve hit the next goal." } },
-    { q: "Someone offers to help, to pay, or to hand you something for nothing.",
-      a: { V: "I don’t like the attention. I change the subject.",
+           E: "I keep adding to the offer until it feels like I’ve earned it." } },
+    { q: "You finally take a full day off, and nothing is on fire. How does it go?",
+      a: { V: "I hope nobody notices I’m gone.",
+           L: "I feel guilty that everyone else is still working.",
+           E: "By lunch, I’ve found something that needs fixing." } },
+    { q: "Someone offers to help, to pay, or to take something off your plate.",
+      a: { V: "I don’t like the attention, so I change the subject.",
            L: "I think of who needs it more than I do.",
-           E: "I can’t take it in. I didn’t earn it." } },
-    { q: "The bigger opportunity shows up. The stage, the client, the role.",
-      a: { V: "I picture everyone watching if I get it wrong.",
-           L: "I think about what it would change with the people who knew me before.",
-           E: "I think about how much harder I’d have to work to keep it." } },
-    { q: "In the house you grew up in, which lesson was loudest?",
+           E: "I can’t really take it in. I didn’t earn it." } },
+    { q: "In the house you grew up in, which lesson was the loudest?",
       a: { V: "Don’t draw attention to yourself.",
            L: "Don’t forget where you come from.",
            E: "Nothing worth having comes easy." } },
-    { q: "Picture actually arriving. The income, the freedom, all of it. Underneath the excitement, what’s the first flicker?",
+    { q: "Picture actually arriving: the income, the freedom, all of it. Underneath the excitement, what’s the first flicker?",
       a: { V: "People will look at me differently.",
            L: "Someone I love won’t be coming with me.",
            E: "It won’t last, or I’ll have to run twice as hard to keep it." } }
   ];
+  var SKIP = "-";            // a question answered with "None of these fit": scores nothing
+  var CLEAR_AT = 6;          // skipping this many of the eight gives the "No strong veto" result
   var SAY = "More money than I’ve ever had is on its way to me.";
   var BODY = [
     { id: "chest", label: "My chest" },
@@ -315,103 +321,114 @@ p { margin: 0; }
     { id: "none", label: "Nothing I could feel" }
   ];
   var NEXT = [
-    { id: "yes", label: "Yes. I have a business or practice." },
+    { id: "yes", label: "Yes. I run a business or practice." },
     { id: "side", label: "I’m building one alongside a job." },
     { id: "no", label: "No. My income comes from somewhere else." }
   ];
-  var NAMES = { V: "Visibility Veto", L: "Loyalty Veto", E: "Ease Veto" };
-  var SLUG = { V: "visibility", L: "loyalty", E: "ease" };
+  var NAMES = { V: "Visibility Veto", L: "Loyalty Veto", E: "Ease Veto", N: "No strong veto" };
+  var SLUG = { V: "visibility", L: "loyalty", E: "ease", N: "none" };
   var TOTAL = 11;
 
-  /* ---------- scoring: one point per answer; ties go to the veto picked most recently ---------- */
+  /* ---------- scoring: one point per answer; ties go to the veto picked most recently; six or more skips = no strong veto ---------- */
   function rank(answers) {
-    var s = { V: 0, L: 0, E: 0 }, last = { V: -1, L: -1, E: -1 };
-    answers.forEach(function (a, i) { if (a) { s[a] += 1; last[a] = i; } });
+    var s = { V: 0, L: 0, E: 0 }, last = { V: -1, L: -1, E: -1 }, skips = 0;
+    answers.forEach(function (a, i) {
+      if (a === SKIP) skips += 1;
+      else if (a) { s[a] += 1; last[a] = i; }
+    });
+    if (skips >= CLEAR_AT) return { veto: "N", second: null, scores: s, skips: skips };
     var order = ["V", "L", "E"].sort(function (a, b) { return (s[b] - s[a]) || (last[b] - last[a]); });
-    return { veto: order[0], second: s[order[1]] > 0 ? order[1] : null, scores: s };
+    return { veto: order[0], second: s[order[1]] > 0 ? order[1] : null, scores: s, skips: skips };
   }
 
-  /* ---------- the three result pages ---------- */
+  /* ---------- the result pages ---------- */
   var RESULTS = {
     V: {
-      open: "Somewhere along the way, being “seen” got associated with danger. So every time you get close to being seen doing your thing, your body votes NO before your mind gets a say.",
+      open: "For you, somewhere along the way, being seen became dangerous. So every time you get close to putting yourself out there, your body pulls you back before your mind even notices.",
       moments: [
-        "You know that moment when the post is written, your finger is over the button, and suddenly it needs one more edit?",
-        "Or when someone asks what you do, and you hear yourself give the shrunken version?",
-        "Or when the thing is finished, has been finished for a while, and you’re still waiting to feel sure before anyone gets to look at it?"
+        "You know that moment when the post is written, your finger is over the “publish” button, and you decide it needs one more edit?",
+        "Or when someone asks what you do, and you hear yourself say, “Oh, it’s just a little thing I do”… when it isn’t little at all?",
+        "Or when the thing has been finished for a while, and you’re still waiting to feel sure before anyone gets to see it?"
       ],
-      tell: ["That last one tells you the whole story. A body that reads being seen as dangerous will always ask for certainty first… and certainty never comes."],
-      ask: "Ask yourself who would see you if you finished it. That’s the spot your body is guarding.",
+      tell: ["That last one tells you a lot. A body that reads being seen as dangerous will always ask for certainty first… and certainty almost never comes first."],
+      ask: "Now picture actually doing it. Whose face shows up first? A parent, an old friend, a colleague, someone who knew you before? Whoever it is, that’s who your body has been protecting you from.",
       why: [
         { p: "You’ve read the books. You’ve done the programs. You could probably teach this stuff." },
-        { p: "A client I’ll call D. had done all of it too. A well-known mindset program, twice. An 18-month mastermind. Six months of tapping. Here’s how she put it to me:" },
-        { said: "“Standing in front of a mirror saying stupid affirmations doesn’t do a damn thing for me.”" },
+        { p: "I worked with a client who could too. She’s a certified coach, and at work she’s the one who makes everyone else’s projects shine. But anything that was hers, she couldn’t finish. In her words, “I couldn’t stop stopping.”" },
+        { p: "She had a book she’d started and quit for years, and a coaching program that was 95% done." },
         { p: "She wasn’t lazy, and she wasn’t doing it wrong. Neither are you." }
       ],
       protect: [
-        "At some point, staying small was the smart move. It kept you safe, or kept the peace, or kept you from being a target. Your body learned that lesson well, and it has been running it ever since.",
-        "Nothing in you is broken. Something in you is protecting.",
-        "And when your body gets a new answer to “is it safe to be seen?”… that moment with your thumb over the button stops being a fight. You just press it."
+        "At some point, staying out of sight was the smart move. It kept you safe, kept the peace, or kept you from being a target. Your body learned that lesson well, and it has been running it ever since.",
+        ["Nothing in you is broken. Something in you ", ["em", "is"], " protecting you."],
+        "And once your body learns that it’s safe to be seen… that moment with your finger over the “publish” button stops being a fight. You just press it.",
+        "(That client finished the book. And she hosted her first live group event, after years of staying “behind the curtain.”)"
       ],
-      reset: "Do it right before the next time someone is about to see your work."
+      reset: "Do it right before the next time someone is about to see your work. Before you post, before the call, before you quote the price."
     },
     L: {
-      open: "Somewhere along the way, having more got paired with losing someone. So every time you get close to having more than the people you love, your body votes no before your mind gets a say.",
+      open: "For you, somewhere along the way, having more started to mean losing the people you love. So every time you get close to having more than the people around you, your body pulls you back before your mind even notices.",
       moments: [
-        "You know that moment when good news lands, and before you’ve even felt it, you’re working out how to tell your family… or whether to tell them at all?",
-        "Or when you catch yourself making the win smaller in the retelling?",
-        "Or when you can spend on everyone else without a flinch, but something for you needs a reason?"
+        "You know that moment when good news comes in, and before you’ve even let yourself feel it, you’re figuring out how to tell your family… or whether to tell them at all?",
+        "Or when the payments come in, and instead of feeling good, you feel a little guilty?",
+        "Or when you can spend on everyone else without thinking twice, but something for you needs a really “good” reason?"
       ],
-      tell: ["That last one is the tell. A body running this veto will let more come in, as long as it’s for somebody else."],
-      ask: "Ask yourself who you’d be moving ahead of if you finished it. That’s the spot your body is guarding.",
+      tell: [["That last one says a lot. A body running this veto will usually let more come in… ", ["em", "as long as it’s for somebody else."]]],
+      ask: "Now picture actually doing it. Who gets a little quiet? Who stops calling as often, or says, “Well, look at you”? Whoever came to mind, that’s who your body is afraid of losing.",
       why: [
         { p: "You’ve read the books. You’ve done the programs. You could probably teach this stuff." },
-        { p: "And your mind already agrees with every word of it. You know your growth doesn’t take anything from the people you love. You could say that sentence in your sleep." },
-        { p: "Your body is the one that hasn’t found out." }
+        { p: "And your mind already agrees with every word of it. You know your growth doesn’t take anything away from the people you love. You could say that sentence in your sleep." },
+        { p: "It’s your body that hasn’t found out yet." }
       ],
       protect: [
-        "For a child, belonging is survival. If wanting more, having more, or being more ever put your place in the family at risk, your body made the only sane choice available. It chose belonging.",
-        "It’s still choosing it. Every time.",
-        "Nothing in you is broken. Something in you is protecting.",
-        "And when your body learns it can have more and still belong… that moment when the good news lands changes. You don’t shrink it. You just get to feel it."
+        "When you’re a kid, belonging is survival. So if wanting more, having more, or being more ever put your place in the family at risk, your body made the only choice that made sense. It chose belonging.",
+        "And it’s still choosing belonging, almost every time good news comes in.",
+        "Nothing in you is broken. Something in you is protecting you.",
+        "And when your body learns it can have more and still belong… that moment when the good news lands changes. You don’t shrink it. You get to feel it."
       ],
-      reset: "Do it the next time good news lands, before you decide how small to make it."
+      reset: "Do it the next time good news comes in, before you decide how small to make it."
     },
     E: {
-      open: "Somewhere along the way, struggle got paired with safety. Earning it the hard way was how you stayed good, stayed worthy, stayed ready. So when life starts to get easy, your body reads it as a warning and votes no before your mind gets a say.",
+      open: "For you, somewhere along the way, struggle became the thing that kept you safe. Earning it the hard way was how you stayed good, stayed worthy, and stayed ready. So when life starts to get easy, your body reads it as a warning and pulls you back before your mind even notices.",
       moments: [
         "You know that moment when a month goes well, money comes in without a fight, and instead of relief you feel… suspicious?",
-        "Or when things finally get calm, and you go find something to fix?",
+        "Or when one client leaves, and even with new ones coming in every week, part of you is sure the rest will leave too?",
         "Or when everything is done, you sit down to rest, and your body won’t let you?"
       ],
       tell: [
-        "That first one is the tell. A body running this veto isn’t afraid of failing. It’s afraid of arriving.",
-        "You may even hear it in your own words: more money means more work, and more to carry."
+        "That first one tells you a lot. A body running this veto usually isn’t afraid of failing so much as it’s afraid of what happens when things actually work out. You may even hear it in your own words: more money means more problems, and more pressure."
       ],
-      ask: "Ask yourself what would get easier if you finished it. That’s the spot your body is guarding.",
+      ask: "Now picture actually doing it, and picture it going well. What’s the first thing you start bracing for? The extra work, the bigger problems, the feeling that it’s too good to last? Whatever came up, that’s what your body has been trying to protect you from.",
       why: [
         { p: "You’ve read the books. You’ve done the programs. You could probably teach this stuff." },
         { p: "So could I, back when I was broke. Two-bedroom apartment. Reading the books every single day." },
         { p: "And I kept seeing coins on the sidewalk. A nickel here, a nickel there. Free money, right at my feet." },
         { p: "I scoffed at it. I said, “No. That thing’s not going to get me anything.”" },
-        { p: "I did that for months." },
-        { p: "I knew every principle. My body still couldn’t take what came easy." }
+        { p: "I did that for months. I knew every principle, and my body still couldn’t take what came easy." }
       ],
       protect: [
-        "If hard work was how you earned your place, then ease feels like cheating. Or like the quiet right before something goes wrong.",
-        "So your body keeps a little struggle on hand. It’s what safe has always felt like.",
-        "Nothing in you is broken. Something in you is protecting.",
-        "And when your body learns that easy is safe… the good month just gets to be a good month. You sit down, and you actually rest."
+        "If hard work was how you earned your place, then easy is going to feel like cheating. Or like the quiet right before something goes wrong.",
+        "So your body keeps a little struggle around, because struggle is what safe has always felt like to you.",
+        "Nothing in you is broken. Something in you is protecting you.",
+        "And when your body learns that easy is safe… the good month gets to be a good month. You sit down, and you actually rest."
       ],
       reset: "Do it the next time things go well and you feel the pull to go find a problem."
     }
   };
-  var DOMINO = "You can’t “believe” your way into a reality your body thinks is dangerous. The affirmation lives in the mind. The veto lives in the body. The two never meet.";
+  var CLEAR = {
+    open: [
+      "Most of the moments in this quiz didn’t fit you, and that’s worth knowing. It usually means your body has already learned that being seen, having more, and letting things be easy are safe enough.",
+      "That doesn’t mean you’ll never feel it. A veto tends to show up at the next threshold: a bigger price, a bigger stage, a bigger month."
+    ],
+    after: "If something is still holding that back, it’s probably quieter than these eight moments could catch.",
+    reset: "Keep the 5-Minute Nervous System Reset for the moments you do feel the pull. It takes five minutes, and it will shift your state."
+  };
+  var DOMINO = "You can’t believe your way into a reality your body still codes as dangerous. The beliefs underneath your veto are real, and they can change. But it’s very hard to even look at a belief while your body is treating it as a matter of safety. So first, we teach your body that it’s safe. Once it feels safe, the limiting beliefs underneath your veto can finally be uncovered and dissolved.";
 
   /* ---------- state ---------- */
   var STEPS = ["intro", "q", "q", "q", "q", "q", "q", "q", "q", "body", "sentence", "next", "gate", "result"];
   var RESULT_STEP = STEPS.length - 1;
-  var SAMPLE = { name: "Susan", sentence: "launching the program I finished two years ago", body: "chest", second: { V: "E", L: "V", E: "L" } };
+  var SAMPLE = { name: "Susan", sentence: "raising my prices", body: "chest", second: { V: "E", L: "V", E: "L", N: null } };
 
   function shuffled() {
     var a = ["V", "L", "E"];
@@ -446,7 +463,9 @@ p { margin: 0; }
     }
     return n;
   }
-  function ps(list, cls) { return list.map(function (t) { return h("p", cls ? { class: cls } : null, t); }); }
+  // a line is plain text, or a list of parts where ["em", "words"] is set in italics
+  function rich(t) { return Array.isArray(t) ? t.map(function (x) { return Array.isArray(x) ? h(x[0], null, x[1]) : x; }) : t; }
+  function ps(list, cls) { return list.map(function (t) { return h("p", cls ? { class: cls } : null, rich(t)); }); }
 
   var stage = document.getElementById("stage");
   var count = document.getElementById("count");
@@ -468,11 +487,15 @@ p { margin: 0; }
   /* ---------- screens ---------- */
   function introScreen() {
     return h("section", { class: "screen intro" },
-      h("h1", { tabindex: "-1" }, "If you’ve done the work and still feel ", h("em", null, "one step away…")),
+      h("p", { class: "lede" }, "The Veto Quiz · about 3 minutes"),
+      h("h1", { tabindex: "-1" }, "On paper, you’ve made it. So why does part of you still brace for it all to ", h("em", null, "fall apart?")),
       h("div", { class: "prose" },
-        h("p", null, "You don’t have a discipline problem. Your body has been voting no."),
-        h("p", null, "There are three ways it does that. This shows you which one is yours.")),
-      h("div", { class: "actions" }, h("button", { class: "btn", type: "button", onclick: function () { go(1); } }, "Show me")));
+        h("p", null, "Maybe you’ve built a business, a practice or a career other people would envy. You’ve read the books. You could probably teach this stuff."),
+        h("p", null, "Maybe you’re waiting for the other shoe to drop. Or there’s one thing you keep almost doing."),
+        h("p", null, "That isn’t a discipline problem. Your body has been quietly vetoing your next level, and it usually does it in one of three ways."),
+        h("p", null, "In about three minutes, you’ll know which one is yours. And you’ll leave with a five-minute tool you can use today.")),
+      h("div", { class: "actions" }, h("button", { class: "btn", type: "button", onclick: function () { go(1); } }, "Show me my veto")),
+      h("p", { class: "quiet" }, "Eleven short screens. There are no right answers."));
   }
 
   function scoredScreen(i) {
@@ -483,7 +506,8 @@ p { margin: 0; }
         return h("button", { class: "choice", type: "button", "aria-pressed": state.answers[i] === v ? "true" : "false",
           onclick: pickThenAdvance(function () { state.answers[i] = v; }) }, item.a[v]);
       })),
-      i > 0 ? backBtn() : h("p", { class: "quiet" }, "Pick the one that sounds most like you. Go with your first answer."));
+      h("button", { class: "skip", type: "button", onclick: function () { state.answers[i] = SKIP; go(state.step + 1); } }, "None of these fit →"),
+      i > 0 ? backBtn() : h("p", { class: "quiet" }, "None of these will fit perfectly. Pick the one that’s closest, even if it’s only true some of the time."));
   }
 
   function bodyScreen() {
@@ -524,7 +548,7 @@ p { margin: 0; }
       h("div", { class: "field" },
         h("label", { for: "f-sentence", class: "stem" }, "“The thing I keep almost doing is…”"),
         box,
-        h("div", { class: "under" }, h("span", { id: "f-sentence-help" }, "One line is plenty. You’ll see it again on your result."), left)),
+        h("div", { class: "under" }, h("span", { id: "f-sentence-help" }, "Raising my prices. Hiring the help. Finishing the book. Taking the real vacation. One line is plenty, and you’ll see it again on your result."), left)),
       err,
       h("div", { class: "actions" }, h("button", { class: "btn", type: "submit" }, "Next")),
       backBtn());
@@ -532,7 +556,7 @@ p { margin: 0; }
 
   function nextScreen() {
     return h("section", { class: "screen" },
-      h("h1", { tabindex: "-1" }, "So I can point you to the right next step: right now, do you earn income from something of your own?"),
+      h("h1", { tabindex: "-1" }, "So I can point you to the right next step: do you earn income from something of your own right now?"),
       h("div", { class: "choices" }, NEXT.map(function (o) {
         return h("button", { class: "choice", type: "button", "aria-pressed": state.business === o.id ? "true" : "false",
           onclick: pickThenAdvance(function () { state.business = o.id; }) }, o.label);
@@ -574,16 +598,16 @@ p { margin: 0; }
     var r = state.sampleVeto
       ? { veto: state.sampleVeto, second: SAMPLE.second[state.sampleVeto], scores: null }
       : rank(state.answers);
-    r.close = state.forceClose || (state.business === "yes" ? "C" : "A");
+    r.close = state.forceClose || (state.business === "yes" ? "C" : state.business === "side" ? "B" : "A");
     return r;
   }
   function bodyLine() {
     var lead = "And when you said “more money than I’ve ever had is on its way to me” out loud, ";
     if (state.body === "none") return null;
     if (state.body === "chest" || state.body === "throat" || state.body === "belly") {
-      return h("p", null, lead + "you felt it in your " + state.body + ". That wasn’t doubt. That was the veto.");
+      return h("p", null, lead + "you felt it in your " + state.body + ". What you felt there was the veto, and now you know exactly where yours lives.");
     }
-    return h("p", null, lead + "your body answered. That wasn’t doubt. That was the veto.");
+    return h("p", null, lead + "your body answered. What you felt was the veto, and now you know it has a home in your body.");
   }
   function link(label, url, ghost) {
     return h("a", { class: "btn" + (ghost ? " ghost" : ""), href: url, target: "_blank", rel: "noopener" }, label);
@@ -647,53 +671,83 @@ p { margin: 0; }
     setTimeout(function () { whenYouTubeReady(function () { stopAtEnd(frame, cover, again); }); }, 0);
     return h("div", { class: "video" }, frame, cover);
   }
+  function thermoUrl(o) { return CONFIG.thermostatUrl + (o.veto === "N" ? "" : "?veto=" + SLUG[o.veto]); }
+  // Hands name, email and veto to the application page through this browser's storage, so they never sit in the address bar.
+  function handOff(o) {
+    try {
+      localStorage.setItem("cte-quiz", JSON.stringify({ name: state.name, email: state.email, veto: o.veto === "N" ? "" : NAMES[o.veto], slug: SLUG[o.veto], at: Date.now() }));
+    } catch (e) {}
+  }
+  function applyLink(o, label, cls) {
+    return h("a", { class: cls, href: CONFIG.applyUrl, onclick: function () { handOff(o); } }, label);
+  }
   function closing(o) {
     var top = [
       h("h2", null, "What this page can’t tell you"),
-      h("p", null, "This result tells you which veto your body is running. It can’t tell you your version of it."),
-      h("p", null, "Where it got installed. Where it’s costing you right now. What order to take it apart in.")
+      h("p", null, o.veto === "N"
+        ? "This result tells you your body isn’t running a strong veto in these moments. It can’t tell you what is still holding back the thing you keep almost doing."
+        : "This result tells you which veto your body is running. It can’t tell you your version of it: where it got installed, where it’s costing you right now, and what order to take it apart in."),
+      o.second ? h("p", null, "Your answers also pointed to the " + NAMES[o.second] + ". It’s quieter, but it’s there, and the way the two work together is particular to you.") : null
     ];
     var sign = [h("p", null, "Rooting for you."), h("p", { class: "sig" }, "Ramon")];
+    var vetoName = o.veto === "N" ? "body" : NAMES[o.veto];
     if (o.close === "C") {
       return h("section", { class: "offer" }, top,
-        h("p", null, "You told me you already have something you’re building. That means this veto is sitting right on top of your income."),
-        h("p", null, "If you’d like help with that, you can book a Roadblock Assessment with me. It’s 45 minutes. We find where your body is saying no, and whether I’m the right person to help you change it."),
-        h("p", null, "Before we talk, I’ll ask you to watch a short training first. It shows you how this works in your body, so we can spend our time on YOUR version of it. Tell me where to send it, and the booking link opens right under the video."),
-        link("Get the training, then book my call", CONFIG.callUrl), sign);
+        h("p", null, "You told me you run a business or practice of your own. That means this veto is sitting right on top of your income."),
+        h("p", null, "Most of the people I work with privately look like that on paper. They’ve built something real, and they’re still braced. Over eight weeks, we calm your body first. Then we go after the beliefs underneath the veto. Then you take action from a calm body instead of an alarmed one."),
+        h("p", null, "I want to be upfront about the investment, so you can decide before we ever talk. Working with me is $5,000 to $8,000."),
+        h("p", null, "If you’re in a position to make an investment like that, and you’d like to find out if we’re a fit, apply for a call. It’s six short questions, and then you pick a time."),
+        applyLink(o, "Apply for a call with me", "btn"),
+        h("p", null, "Not ready for that yet? There’s a smaller first step. The Income Thermostat Reset finds the number your " + vetoName + " keeps pulling you back to, and in about 40 minutes you’ll feel it loosen. It’s $27."),
+        link("Start with the $27 Reset", thermoUrl(o), true),
+        sign);
     }
     return h("section", { class: "offer" }, top,
-      o.second ? h("p", null, "Your answers also pointed to the " + NAMES[o.second] + ". It’s quieter, but it’s there, and the way the two work together is particular to you.") : null,
-      h("p", null, "You’ve had plenty of good information over the years. It was written for everyone. Your nervous system isn’t everyone’s."),
-      h("p", null, "That’s why I make the Safety Blueprint. You answer a set of questions, and I build your map by hand: 10 to 15 written pages, plus a video where I walk you through it myself."),
-      h("p", null, "It’s $149. If you’d like me to map yours, here’s how it works."),
-      link("Show me the Safety Blueprint", CONFIG.blueprintUrl + "#" + SLUG[o.veto]), sign);
+      h("p", null, "You’ve had plenty of good information over the years. It was written for everyone, and your nervous system isn’t everyone’s."),
+      h("p", null, "So here’s the next step I’d recommend."),
+      h("p", null, "Your veto has a number attached to it. It’s the income your life keeps snapping back to, no matter how good a month gets. The Income Thermostat Reset helps you find that number and see what set it there. Then an 18-minute guided practice lets you feel your body loosen its grip on it, maybe for the first time."),
+      h("p", null, "It takes about 40 minutes, in one sitting, and it’s $27."),
+      link("Find my number — $27", thermoUrl(o)),
+      o.close === "B" ? h("p", { class: "small" }, "And if you’re ready to invest in this at a deeper level, working with me privately is $5,000 to $8,000. ", applyLink(o, "You can apply for a call here.", "textlink")) : null,
+      sign);
   }
   function resultScreen() {
-    var o = outcome(), r = RESULTS[o.veto];
-    return h("article", { class: "screen" },
-      h("p", { class: "lede" }, "Your result"),
-      h("h1", { tabindex: "-1" }, state.name + ", your body is running ", h("em", null, "the " + NAMES[o.veto] + ".")),
-      h("div", { class: "letter" },
-        h("p", null, r.open),
-        h("h2", null, "Does this sound familiar?"),
-        ps(r.moments, "moment"),
-        ps(r.tell),
-        h("h2", null, "You told me the thing you keep almost doing is:"),
-        h("p", { class: "own" }, "“" + state.sentence + "”"),
-        h("p", null, r.ask),
-        bodyLine(),
-        h("h2", null, "Why the work you’ve done hasn’t changed this"),
-        r.why.map(function (b) { return b.said ? h("p", { class: "said" }, b.said) : h("p", null, b.p); }),
-        h("p", null, DOMINO),
-        h("h2", null, "This is protection, not a flaw"),
-        ps(r.protect),
-        h("section", { class: "letter reset" },
-          h("h2", null, "Your first step"),
-          h("p", null, "A veto overrides intention. Your body needs a different experience, not a better argument."),
-          h("p", null, "Start with the 5-Minute Nervous System Reset. Five minutes. Body first."),
-          h("p", null, r.reset),
-          resetPlayer())),
-      closing(o));
+    var o = outcome(), clear = o.veto === "N", r = clear ? null : RESULTS[o.veto];
+    var heading = clear
+      ? h("h1", { tabindex: "-1" }, state.name + ", your body isn’t running a ", h("em", null, "strong veto right now."))
+      : h("h1", { tabindex: "-1" }, state.name + ", your body is running ", h("em", null, "the " + NAMES[o.veto] + "."));
+    var letter = clear
+      ? h("div", { class: "letter" },
+          ps(CLEAR.open),
+          h("h2", null, "You told me the thing you keep almost doing is:"),
+          h("p", { class: "own" }, "“" + state.sentence + "”"),
+          h("p", null, CLEAR.after),
+          bodyLine(),
+          h("section", { class: "letter reset" },
+            h("h2", null, "Your first step"),
+            h("p", null, CLEAR.reset),
+            resetPlayer()))
+      : h("div", { class: "letter" },
+          h("p", null, r.open),
+          h("h2", null, "Does this sound familiar?"),
+          ps(r.moments, "moment"),
+          ps(r.tell),
+          h("h2", null, "You told me the thing you keep almost doing is:"),
+          h("p", { class: "own" }, "“" + state.sentence + "”"),
+          h("p", null, r.ask),
+          bodyLine(),
+          h("h2", null, "Why the work you’ve done hasn’t changed this"),
+          r.why.map(function (b) { return b.said ? h("p", { class: "said" }, b.said) : h("p", null, b.p); }),
+          h("p", null, DOMINO),
+          h("h2", null, "Something in you is protecting you"),
+          ps(r.protect),
+          h("section", { class: "letter reset" },
+            h("h2", null, "Your first step"),
+            h("p", null, "A veto overrides your intentions, and no argument will talk your body out of it. What changes it is the feeling of safety, again and again."),
+            h("p", null, "Start with the 5-Minute Nervous System Reset. It takes five minutes, and it will shift your state."),
+            h("p", null, r.reset),
+            resetPlayer()));
+    return h("article", { class: "screen" }, h("p", { class: "lede" }, "Your result"), heading, letter, closing(o));
   }
 
   /* ---------- what gets sent with every submission ---------- */
@@ -704,11 +758,14 @@ p { margin: 0; }
       first_name: state.name, email: state.email,
       veto: NAMES[o.veto], tag: "veto-" + SLUG[o.veto], second_veto: o.second ? NAMES[o.second] : "",
       score_visibility: o.scores ? o.scores.V : "", score_loyalty: o.scores ? o.scores.L : "", score_ease: o.scores ? o.scores.E : "",
-      answers: SCORED.map(function (it, i) { return (i + 1) + ". " + it.q + " > " + (state.answers[i] ? it.a[state.answers[i]] : ""); }).join("\n"),
+      answers: SCORED.map(function (it, i) { var a = state.answers[i]; return (i + 1) + ". " + it.q + " > " + (a === SKIP ? "(none of these fit)" : a ? it.a[a] : ""); }).join("\n"),
       // one short line for the subscriber record: the three scores, then the letter picked on each of the eight questions
-      answers_short: o.scores ? "Visibility " + o.scores.V + ", Loyalty " + o.scores.L + ", Ease " + o.scores.E + ". Picks 1-8: " + state.answers.map(function (a) { return a || "-"; }).join(" ") : "",
+      answers_short: o.scores ? "Visibility " + o.scores.V + ", Loyalty " + o.scores.L + ", Ease " + o.scores.E + ", skipped " + o.skips + ". Picks 1-8: " + state.answers.map(function (a) { return a || "-"; }).join(" ") : "",
       felt_it_in: state.body || "", their_sentence: state.sentence,
-      has_business: state.business || "", next_step: { A: "Safety Blueprint", C: "Roadblock Assessment" }[o.close]
+      has_business: state.business || "",
+      // business owners get the call track in the emails (Block C); everyone else gets the $27 track (Block A)
+      track_tag: o.close === "C" ? "quiz-business" : "quiz-thermostat",
+      next_step: { A: "Income Thermostat Reset", B: "Income Thermostat Reset (call offered)", C: "Call application" }[o.close]
     };
   }
   function post(data) {
@@ -757,7 +814,7 @@ p { margin: 0; }
   }
 
   /* ---------- preview strip ---------- */
-  var CLOSES = { A: "Blueprint", C: "Call" };
+  var CLOSES = { A: "$27", B: "$27 + call line", C: "Call" };
   function syncPreview() {
     if (!CONFIG.preview) return;
     var onResult = state.step === RESULT_STEP, o = onResult ? outcome() : null;
@@ -774,13 +831,13 @@ p { margin: 0; }
     if (!CONFIG.preview) return;
     document.getElementById("preview").hidden = false;
     var vrow = document.getElementById("preview-vetoes"), crow = document.getElementById("preview-closes");
-    ["V", "L", "E"].forEach(function (v) {
+    ["V", "L", "E", "N"].forEach(function (v) {
       vrow.append(h("button", { class: "chip", type: "button", "data-v": v, onclick: function () {
         state.sampleVeto = v; state.name = SAMPLE.name; state.sentence = SAMPLE.sentence; state.body = SAMPLE.body;
         go(RESULT_STEP);
-      } }, NAMES[v].replace(" Veto", "")));
+      } }, v === "N" ? "None" : NAMES[v].replace(" Veto", "")));
     });
-    ["A", "C"].forEach(function (c) {
+    ["A", "B", "C"].forEach(function (c) {
       crow.append(h("button", { class: "chip", type: "button", "data-c": c, onclick: function () {
         state.forceClose = c;
         if (state.step !== RESULT_STEP) {
