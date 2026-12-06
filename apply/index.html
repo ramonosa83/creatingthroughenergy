@@ -165,10 +165,9 @@ input:focus, textarea:focus { outline: 2px solid var(--gold); outline-offset: 1p
 
   /* ---------- settings ---------- */
   var CONFIG = {
-    // Zapier webhook that sends each application to you (and to GHL). EMPTY = nothing is sent yet.
-    // Fill this in before the page goes live, or applications go nowhere.
-    hookUrl: "",
-    bookUrl: "https://go.creatingthroughenergy.com/book",            // the GHL calendar
+    // Zapier webhook "Call application to Ramon's email": emails each application to Ramon, with Reply-To set to the applicant
+    hookUrl: "https://hooks.zapier.com/hooks/catch/3920801/4rsb8l1/",
+    bookUrl: "https://calendly.com/creatingthroughenergy/creating-through-energy-alignment-call",   // the 45-minute Alignment Call in Calendly
     thermostatUrl: "https://thermostat.creatingthroughenergy.com/"   // the $27; ?veto= is added when we know it
   };
 
