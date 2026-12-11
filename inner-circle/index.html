@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Inner Circle with Ramon Osa · 14 days for $7</title>
+<meta name="description" content="A voice note from Ramon every weekday morning, a daily practice for your body, and a circle of people who think your next level is normal. Your first 14 days for $7.">
+<meta property="og:title" content="Your body won't let you outgrow the people around you. So let's give it a new circle.">
+<meta property="og:description" content="The Inner Circle with Ramon Osa. Daily voice notes, a daily practice for your body, a live class every month, and the 30-Day Subconscious Reset. 14 days for $7.">
+<meta property="og:image" content="https://www.creatingthroughenergy.com/ramon.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='42' fill='%23C8AF78'/%3E%3Ccircle cx='50' cy='50' r='20' fill='%230D0D14'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0D0D14;--bg2:#13131C;--bg3:#1A1A25;--bg4:#22222F;
+    --gold:#C8AF78;--gold2:#E3CC96;--gold3:#F0DCAE;
+    --text:#ECE6DA;--muted:#A79F91;--line:rgba(200,175,120,.18);--line2:rgba(200,175,120,.32);
+    --serif:'Cormorant Garamond',Georgia,serif;--sans:'Jost',system-ui,-apple-system,sans-serif;
+    --chat:-apple-system,BlinkMacSystemFont,'Jost','Segoe UI',sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:var(--sans);font-weight:300;background:var(--bg);color:var(--text);line-height:1.7;font-size:18px;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.1;letter-spacing:-.01em;color:#fff;text-wrap:balance}
+  h2{font-size:clamp(34px,5vw,56px);margin:0 0 28px}
+  h2 em,h1 em{font-style:italic;color:var(--gold2)}
+  p{margin:0 0 1.1em}
+  strong{font-weight:500;color:#fff}
+  a{color:var(--gold)}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+  .narrow{max-width:700px}
+  section{position:relative;padding:110px 0}
+  .eyebrow{font-size:12px;font-weight:500;letter-spacing:.26em;text-transform:uppercase;color:var(--gold);margin:0 0 18px}
+  .lead{font-family:var(--serif);font-style:italic;font-size:clamp(23px,2.8vw,30px);line-height:1.35;color:var(--gold2)}
+  .alt{background:var(--bg2)}
+  .rule{border-top:1px solid var(--line)}
+
+  /* buttons */
+  .btn{display:inline-block;text-align:center;text-decoration:none;cursor:pointer;background:var(--gold);color:var(--bg);
+    font:500 15px/1.4 var(--sans);letter-spacing:.14em;text-transform:uppercase;padding:20px 40px;border-radius:999px;border:1px solid var(--gold);
+    box-shadow:0 14px 40px rgba(200,175,120,.22);transition:transform .15s ease,background .2s ease,box-shadow .2s ease}
+  .btn:hover{background:var(--gold2);transform:translateY(-2px);box-shadow:0 18px 48px rgba(200,175,120,.32)}
+  .btn:active{transform:scale(.98)}
+  .btn.block{display:block;width:100%}
+  .terms{display:block;margin-top:14px;font-size:14px;line-height:1.55;color:var(--muted);max-width:460px}
+  .center{text-align:center}.center .terms{margin-left:auto;margin-right:auto}
+
+  /* ===== HERO ===== */
+  .hero{padding:70px 0 90px;overflow:hidden;min-height:100vh;display:flex;align-items:center}
+  .hero:before{content:"";position:absolute;inset:0;background:
+    radial-gradient(900px 600px at 82% -8%,rgba(200,175,120,.20),transparent 62%),
+    radial-gradient(700px 500px at -10% 110%,rgba(200,175,120,.08),transparent 60%);pointer-events:none}
+  .hero .wrap{position:relative;width:100%}
+  .brand{display:flex;align-items:center;gap:12px;margin-bottom:56px}
+  .brand svg{width:38px;height:auto}
+  .brand span{font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--muted);font-weight:500}
+  .invites{font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);font-weight:500;margin-bottom:10px}
+  .title{font-family:var(--serif);font-weight:400;color:#fff;line-height:.86;letter-spacing:-.035em;margin:0 0 0 -.04em;
+    font-size:clamp(74px,16vw,206px)}
+  .title .the{display:block;font-style:italic;font-size:.3em;letter-spacing:0;line-height:1;color:var(--gold2);margin:0 0 .12em .12em}
+  .title .live{display:inline-flex;align-items:center;gap:.25em;font-family:var(--sans);font-size:.075em;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);vertical-align:.95em;margin-left:.5em;font-weight:500}
+  .title .live i{width:.8em;height:.8em;border-radius:50%;background:var(--gold);animation:pulse 1.8s ease-out infinite}
+  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(200,175,120,.7)}70%,100%{box-shadow:0 0 0 .9em rgba(200,175,120,0)}}
+  .hero h1{font-size:clamp(30px,4.2vw,50px);line-height:1.15;max-width:820px;margin:46px 0 22px}
+  .hero .sub{max-width:600px;font-size:19px;color:var(--text)}
+  .facts{display:flex;flex-wrap:wrap;gap:14px 44px;margin:38px 0 40px;padding-top:24px;border-top:1px solid var(--line);max-width:820px}
+  .facts div{font-size:12px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:#fff;line-height:1.6}
+  .facts small{display:block;font-size:11px;color:var(--gold);letter-spacing:.18em;font-weight:500}
+  .notif{position:absolute;right:24px;top:-8px;width:330px;padding:14px 16px;border-radius:20px;
+    background:rgba(236,230,218,.07);border:1px solid rgba(236,230,218,.14);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+    display:grid;grid-template-columns:40px 1fr;gap:12px;font-family:var(--chat);box-shadow:0 20px 50px rgba(0,0,0,.35);
+    animation:drop .9s cubic-bezier(.2,.8,.2,1) .8s backwards}
+  @keyframes drop{from{opacity:0;transform:translateY(-16px) scale(.97)}to{opacity:1;transform:none}}
+  .notif .ic,.ncard .ic{width:40px;height:40px;border-radius:11px;background:var(--bg);border:1px solid var(--line2);display:flex;align-items:center;justify-content:center}
+  .notif .ic svg,.ncard .ic svg{width:26px}
+  .notif .t,.ncard .t{display:flex;justify-content:space-between;font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--gold)}
+  .notif .t span:last-child,.ncard .t span:last-child{letter-spacing:.02em;text-transform:none;font-weight:400;color:var(--muted)}
+  .notif p,.ncard p{margin:3px 0 0;font-size:14.5px;line-height:1.42;color:var(--text)}
+  .typing{display:flex;align-items:center;gap:12px;margin-top:46px;font-size:14px;color:var(--muted)}
+  .dots{display:inline-flex;gap:5px;padding:11px 14px;border-radius:18px;background:rgba(236,230,218,.08)}
+  .dots i{width:7px;height:7px;border-radius:50%;background:var(--gold2);opacity:.35;animation:dot 1.3s ease-in-out infinite}
+  .dots i:nth-child(2){animation-delay:.18s}.dots i:nth-child(3){animation-delay:.36s}
+  @keyframes dot{0%,60%,100%{opacity:.3;transform:none}30%{opacity:1;transform:translateY(-3px)}}
+
+  /* ===== LETTER ===== */
+  .letter .grid{display:grid;grid-template-columns:1.15fr .85fr;gap:80px;align-items:start}
+  .letter p{color:var(--text)}
+  .letter .turn{font-family:var(--serif);font-size:clamp(24px,2.8vw,30px);line-height:1.35;color:#fff;margin:34px 0}
+  .letter .turn em{color:var(--gold2)}
+  .aside{position:sticky;top:40px}
+  .chat{font-family:var(--chat);font-size:15.5px;line-height:1.4;background:var(--bg2);border:1px solid var(--line);border-radius:26px;padding:22px 20px 24px;box-shadow:0 30px 70px rgba(0,0,0,.35)}
+  .chat .hd{display:flex;align-items:center;gap:10px;padding:0 4px 14px;margin-bottom:14px;border-bottom:1px solid var(--line);font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#fff}
+  .chat .hd .av{width:32px;height:32px;border-radius:50%;background:var(--bg) center/cover no-repeat;border:1px solid var(--line2)}
+  .chat .hd small{margin-left:auto;font-weight:400;letter-spacing:.02em;text-transform:none;color:var(--muted)}
+  .who{font-size:11px;letter-spacing:.06em;color:var(--muted);margin:12px 6px 4px}
+  .who.r{text-align:right}
+  .msg{max-width:86%;width:fit-content;padding:11px 15px;border-radius:20px;margin:0 0 6px}
+  .msg.him{background:var(--bg4);color:var(--text);border-bottom-left-radius:6px}
+  .msg.me{margin-left:auto;background:var(--gold);color:var(--bg);border-bottom-right-radius:6px}
+  .msg.voice{display:flex;align-items:center;gap:10px}
+  .msg.voice .play{width:28px;height:28px;border-radius:50%;background:var(--gold);flex:none;position:relative}
+  .msg.voice .play:after{content:"";position:absolute;left:11px;top:8px;border-left:9px solid var(--bg);border-top:6px solid transparent;border-bottom:6px solid transparent}
+  .msg.voice .wave{display:flex;gap:2px;align-items:center;height:22px}
+  .msg.voice .wave i{width:2.5px;border-radius:2px;background:var(--gold2);opacity:.8}
+  .msg.voice small{font-size:12px;color:var(--muted)}
+  .stamp{text-align:center;font-size:11px;color:var(--muted);letter-spacing:.06em;margin:2px 0 10px}
+  .chat.pre .msg,.chat.pre .who{opacity:0;transform:translateY(10px)}
+  .chat .msg,.chat .who{transition:opacity .5s ease,transform .5s ease}
+  .illus{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin:14px 0 0;text-align:center}
+
+  /* ===== RAMON ===== */
+  .ramon{background:linear-gradient(180deg,var(--bg2),var(--bg))}
+  .ramon .grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:80px;align-items:center}
+  .portrait{position:relative;aspect-ratio:1/1;max-width:440px}
+  .portrait:before{content:"";position:absolute;inset:-8%;border-radius:50%;background:radial-gradient(closest-side,rgba(200,175,120,.28),transparent 72%)}
+  .portrait img{position:relative;width:100%;height:auto;display:block;border-radius:50%}
+  .portrait .ring{position:absolute;inset:-14px;border:1px solid var(--line2);border-radius:50%}
+  .portrait .tag{position:absolute;right:-6px;bottom:28px;background:var(--bg);border:1px solid var(--line2);border-radius:999px;padding:9px 18px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold2);font-weight:500;transform:rotate(-3deg)}
+  .ramon p{color:var(--text)}
+  .ramon .quiet{font-family:var(--serif);font-style:italic;font-size:26px;line-height:1.3;color:var(--gold2);margin:8px 0 26px}
+
+  /* ===== MORNINGS ===== */
+  .mornings .grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:80px;align-items:center}
+  .mornings p{color:var(--text)}
+  .notes{display:grid;gap:14px;font-family:var(--chat)}
+  .ncard{padding:14px 16px;border-radius:20px;background:rgba(236,230,218,.05);border:1px solid rgba(236,230,218,.12);display:grid;grid-template-columns:40px 1fr;gap:12px}
+  .notes.pre .ncard{opacity:0;transform:translateY(14px)}
+  .ncard{transition:opacity .55s ease,transform .55s ease}
+  .ncard:nth-child(2){margin-left:28px}.ncard:nth-child(3){margin-left:10px}.ncard:nth-child(4){margin-left:40px}
+
+  /* ===== INSIDE ===== */
+  .inside .intro{display:grid;grid-template-columns:1fr 1fr;gap:20px 80px;margin-bottom:60px;align-items:end}
+  .inside .intro p{color:var(--muted);margin:0}
+  .rows{border-top:1px solid var(--line)}
+  .row{display:grid;grid-template-columns:60px .8fr 1.5fr;gap:12px 40px;padding:38px 0;border-bottom:1px solid var(--line);align-items:baseline}
+  .row .n{font-family:var(--serif);font-size:20px;color:var(--gold);font-style:italic}
+  .row h3{font-size:clamp(32px,4vw,46px);line-height:1;font-style:italic;font-weight:400;color:#fff}
+  .row h3 small{display:block;font-family:var(--sans);font-style:normal;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-top:12px;font-weight:500}
+  .row p{margin:0;color:var(--text);max-width:560px}
+
+  /* ===== PROOF ===== */
+  .proof{text-align:center;padding:120px 0}
+  .proof:before{content:"";position:absolute;inset:0;background:radial-gradient(700px 360px at 50% 50%,rgba(200,175,120,.10),transparent 70%);pointer-events:none}
+  .proof .q{font-family:var(--serif);font-size:clamp(32px,4.8vw,58px);line-height:1.15;color:#fff;max-width:940px;margin:0 auto 26px;font-weight:400}
+  .proof .q:before{content:"\201C";display:block;font-size:2.1em;line-height:.6;color:var(--gold);margin-bottom:.1em}
+  .proof .by{font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+  .proof .ctx{color:var(--muted);font-size:16px;margin-top:10px}
+
+  /* ===== FOR ===== */
+  .for .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:80px}
+  .for ul{list-style:none;border-top:1px solid var(--line)}
+  .for li{position:relative;padding:20px 0 20px 40px;border-bottom:1px solid var(--line);font-size:19px;color:#fff}
+  .for li:before{content:"";position:absolute;left:4px;top:31px;width:8px;height:8px;background:var(--gold);transform:rotate(45deg)}
+  .for .not{margin-top:30px;color:var(--muted)}
+  .for .not b{color:var(--text);font-weight:500}
+
+  /* ===== OFFER ===== */
+  .offer .top{text-align:center;max-width:640px;margin:0 auto 56px}
+  .offerbox{display:grid;grid-template-columns:1.05fr .95fr;max-width:1000px;margin:0 auto;align-items:stretch}
+  .card{position:relative;overflow:hidden;background:linear-gradient(165deg,#1C1B26 0%,var(--bg2) 60%,var(--bg) 100%);border-radius:6px;padding:54px 48px 46px;
+    outline:1px solid var(--line2);outline-offset:-12px;box-shadow:0 40px 80px rgba(0,0,0,.45)}
+  .card:before{content:"";position:absolute;inset:0;background:radial-gradient(520px 280px at 50% -20%,rgba(200,175,120,.18),transparent 62%);pointer-events:none}
+  .card>*{position:relative}
+  .card .kind{font-size:12px;font-weight:500;letter-spacing:.26em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
+  .card h3{font-size:clamp(40px,5vw,58px);font-style:italic;font-weight:400;margin-bottom:18px}
+  .price{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:6px}
+  .price b{font-family:var(--serif);font-weight:500;font-size:84px;line-height:1;color:#fff}
+  .price span{font-size:15px;color:var(--gold2);letter-spacing:.04em}
+  .card ul{list-style:none;margin:22px 0 34px;padding-top:22px;border-top:1px solid var(--line)}
+  .card li{position:relative;padding:0 0 12px 26px;font-size:16.5px;color:var(--text)}
+  .card li:before{content:"";position:absolute;left:3px;top:.65em;width:7px;height:7px;background:var(--gold);transform:rotate(45deg)}
+  .card .terms{max-width:none}
+  .side{padding:20px 0 0 56px;display:flex;flex-direction:column;justify-content:center}
+  .side blockquote{font-family:var(--serif);font-size:clamp(26px,2.8vw,32px);line-height:1.3;color:#fff;font-style:italic;border-left:2px solid var(--gold);padding:4px 0 4px 24px;margin-bottom:12px}
+  .side .by{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);padding-left:26px;margin-bottom:38px}
+  .side p{color:var(--text)}
+
+  /* ===== FAQ ===== */
+  .faq .grid{display:grid;grid-template-columns:.7fr 1.3fr;gap:80px}
+  .faq h2{position:sticky;top:40px;align-self:start}
+  details{border-top:1px solid var(--line)}
+  details:last-child{border-bottom:1px solid var(--line)}
+  summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:26px 0;font-family:var(--serif);font-size:clamp(21px,2.4vw,26px);line-height:1.25;color:#fff}
+  summary::-webkit-details-marker{display:none}
+  summary:after{content:"+";flex:none;width:34px;height:34px;border:1px solid var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;font:300 22px/1 var(--sans);color:var(--gold);transition:transform .25s ease,background .2s ease,color .2s ease}
+  details[open] summary:after{transform:rotate(45deg);background:var(--gold);color:var(--bg)}
+  details p{padding:0 54px 26px 0;margin:0;color:var(--text)}
+
+  /* ===== FINAL ===== */
+  .final{padding:130px 0 80px;overflow:hidden}
+  .final:before{content:"";position:absolute;inset:0;background:radial-gradient(900px 560px at 20% 0%,rgba(200,175,120,.16),transparent 62%);pointer-events:none}
+  .final .wrap{position:relative}
+  .final .notif{position:static;margin-bottom:36px;animation:none;width:min(340px,100%)}
+  .final h2{font-size:clamp(44px,7.4vw,98px);line-height:1;max-width:980px;font-weight:400}
+  .final p{max-width:580px;font-size:19px}
+  .sig{font-family:var(--serif);font-style:italic;font-size:30px;color:var(--gold2);margin:36px 0 4px}
+  .ps{margin-top:40px;padding-top:26px;border-top:1px solid var(--line);max-width:580px;color:var(--text)}
+  .ps b{color:var(--gold2);font-weight:500}
+  footer{margin-top:90px;padding-top:26px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;font-size:13px;color:var(--muted)}
+  footer a{color:var(--muted);text-decoration:none;margin-left:18px}
+  footer a:hover{color:var(--gold)}
+
+  /* sticky mobile bar */
+  .stick{position:fixed;left:12px;right:12px;bottom:12px;z-index:50;display:none;align-items:center;gap:14px;padding:10px 10px 10px 20px;border-radius:999px;
+    background:rgba(19,19,28,.94);border:1px solid var(--line2);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 14px 34px rgba(0,0,0,.5);transform:translateY(150%);transition:transform .35s ease}
+  .stick.show{transform:none}
+  .stick span{flex:1;font-family:var(--serif);font-style:italic;font-size:19px;line-height:1.15;color:#fff}
+  .stick .btn{padding:13px 22px;font-size:12px;letter-spacing:.12em;box-shadow:none}
+  @media(max-width:640px){.stick .btn{display:inline-block;width:auto;flex:none;padding:13px 26px}}
+
+  /* reveal */
+  .rv{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s ease}
+  .rv.in{opacity:1;transform:none}
+
+  @media(max-width:1060px){.notif{position:static;margin:0 0 40px}.hero{min-height:0}}
+  @media(max-width:900px){
+    section{padding:80px 0}
+    .letter .grid,.ramon .grid,.mornings .grid,.inside .intro,.for .grid,.faq .grid,.offerbox{grid-template-columns:1fr;gap:48px}
+    .aside,.faq h2{position:static}
+    .portrait{max-width:320px;margin:0 auto}
+    .row{grid-template-columns:1fr;gap:10px;padding:30px 0}
+    .row .n{display:none}
+    .side{padding:0}
+    .ncard:nth-child(n){margin-left:0}
+  }
+  @media(max-width:640px){
+    body{font-size:17px}
+    .wrap{padding:0 20px}
+    .hero{padding:40px 0 60px}
+    .brand{margin-bottom:36px}
+    .title .live{display:none}
+    .btn{display:block;width:100%;padding:18px 22px;font-size:13px}
+    .card{padding:40px 26px 34px}
+    .price b{font-size:68px}
+    details p{padding-right:0}
+    .stick{display:flex}
+    .final{padding:90px 0 120px}
+  }
+  @media(prefers-reduced-motion:reduce){
+    *,*:before,*:after{animation:none!important;transition:none!important}
+    .rv,.chat.pre .msg,.chat.pre .who,.notes.pre .ncard{opacity:1!important;transform:none!important}
+  }
+</style>
+</head>
+<body>
+
+<!-- ===================== 01 HERO ===================== -->
+<header class="hero">
+  <div class="wrap">
+    <div class="brand">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 205" aria-hidden="true"><defs><linearGradient id="hg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#8F6524"/><stop offset="22%" stop-color="#C8AF78"/><stop offset="48%" stop-color="#F0DCAE"/><stop offset="72%" stop-color="#C8AF78"/><stop offset="100%" stop-color="#9A6E29"/></linearGradient><linearGradient id="hg2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#F2E1B8"/><stop offset="38%" stop-color="#CDA968"/><stop offset="100%" stop-color="#8F6524"/></linearGradient></defs><circle cx="100" cy="100" r="72" fill="none" stroke="url(#hg1)" stroke-width="5"/><rect x="74" y="58" width="52" height="86" rx="26" fill="none" stroke="url(#hg2)" stroke-width="6"/><circle cx="100" cy="84" r="16" fill="url(#hg2)"/></svg>
+      <span>Creating Through Energy</span>
+    </div>
+
+    <div class="notif" aria-hidden="true">
+      <div class="ic"><svg viewBox="0 0 200 205"><circle cx="100" cy="100" r="72" fill="none" stroke="#C8AF78" stroke-width="9"/><rect x="74" y="58" width="52" height="86" rx="26" fill="none" stroke="#E3CC96" stroke-width="10"/><circle cx="100" cy="84" r="16" fill="#E3CC96"/></svg></div>
+      <div><div class="t"><span>The Inner Circle</span><span>now</span></div>
+      <p>Ramon: Good morning. Before your mind decides what kind of day this is, put a hand on your chest with me.</p></div>
+    </div>
+
+    <div class="invites">Ramon Osa invites you into</div>
+    <div class="title" role="heading" aria-level="1"><span class="the">the</span>Inner Circle<span class="live"><i></i>Live</span></div>
+
+    <h1>Your body won't let you outgrow the people around you. <em>So let's give it a new circle.</em></h1>
+    <p class="sub">Every weekday morning I send a voice note from my real life, along with a short practice we do together. A little at a time, your body gets used to having more, with people who get excited when you say your number out loud.</p>
+
+    <div class="facts">
+      <div><small>Every weekday</small>Voice notes from Ramon</div>
+      <div><small>Every month</small>A live class with Q&amp;A</div>
+      <div><small>Day one</small>The 30-Day Reset</div>
+    </div>
+
+    <a class="btn cta" href="https://creatingthroughenergy.thrivecart.com/inner-circle-trial/">Come into the circle · $7</a>
+    <span class="terms">Your first 14 days for $7. Then $47/month, renewing automatically unless you cancel. Cancel anytime.</span>
+
+    <div class="typing"><span class="dots"><i></i><i></i><i></i></span><span>Ramon is recording a voice note…</span></div>
+  </div>
+</header>
+
+<!-- ===================== 02 THE INVITATION ===================== -->
+<section class="letter rule">
+  <div class="wrap">
+    <div class="grid">
+      <div class="rv">
+        <div class="eyebrow">A note from Ramon</div>
+        <h2>Here's something I keep seeing with my <em>private clients.</em></h2>
+        <p>They're accomplished. They've built something real. They've read the books and done the visualizations, and they could teach most of this stuff themselves.</p>
+        <p>And then the next level shows up… and they find a reason to stay where they are.</p>
+        <p>When we dig into WHY, it's almost never about the money.</p>
+        <p>Somewhere along the way, their body decided that having more means losing people. The family that's used to seeing them a certain way. The friends who might look at them differently. The version of themselves everyone already knows.</p>
+        <p>So the body hits the brakes. And from the inside, it feels like procrastination, or bad timing, or "it's just not aligned yet."</p>
+        <p class="turn">Now I want to offer some encouragement. Nothing in you is broken. <em>Something in you is protecting you.</em></p>
+        <p>And you can't talk a body out of that. You can't affirm your way past it either. The body learned to be scared through experience, and it learns it's safe the same way: by living through more, over and over, until more feels normal.</p>
+        <p>So I thought, what if we gave it that experience every single day?</p>
+        <p>A place where more is normal. Where someone shares a money win at breakfast and nobody flinches. Where you say your big dream out loud and the answer is, "Okay… when?"</p>
+        <p><strong>That's the Inner Circle.</strong></p>
+        <p>Every weekday morning you'll get a voice note from me and one small thing to practice. Your body gets a little more used to having more, one degree at a time, alongside people who are doing the same thing.</p>
+        <p>Consider this your invitation.</p>
+        <div style="margin-top:34px">
+          <a class="btn cta" href="https://creatingthroughenergy.thrivecart.com/inner-circle-trial/">Add me to the circle · $7</a>
+          <span class="terms">Your first 14 days for $7. Then $47/month, renewing automatically unless you cancel. Cancel anytime.</span>
+        </div>
+      </div>
+
+      <div class="aside">
+        <div class="chat pre" id="chat1">
+          <div class="hd"><span class="av" style="background-image:url('../ramon.png')"></span>The Inner Circle<small>Tuesday</small></div>
+          <div class="stamp">7:04 AM</div>
+          <div class="who">Ramon</div>
+          <div class="msg him voice"><span class="play"></span><span class="wave" data-wave></span><small>3:12</small></div>
+          <div class="msg him">Today's practice: say your full price out loud once before lunch. To a client, to the mirror, to your dog. Then tell us what your body did.</div>
+          <div class="who r">Member</div>
+          <div class="msg me">Did it on a call at 10. Voice shook. Didn't discount. 🙌</div>
+          <div class="who">Member</div>
+          <div class="msg him">That's the one I always shrink. Doing it this afternoon.</div>
+          <div class="who">Ramon</div>
+          <div class="msg him">Voice shaking and you said it anyway. That's the rep. That's exactly how the body learns.</div>
+        </div>
+        <p class="illus">Illustrative preview, not real messages</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 03 RAMON ===================== -->
+<section class="ramon rule">
+  <div class="wrap">
+    <div class="grid">
+      <div class="portrait rv">
+        <span class="ring"></span>
+        <img src="../ramon.png" alt="Ramon Osa" width="720" height="720" loading="lazy">
+        <span class="tag">Since 2006</span>
+      </div>
+      <div class="rv">
+        <div class="eyebrow">Who you'll hear from</div>
+        <h2>I've been studying this since 2006. <em>For a lot of those years, I did it wrong.</em></h2>
+        <p>I picked up my first book on the Law of Attraction in 2006, and I never put it down.</p>
+        <p>Years later, I was broke. Raquel, our daughter and I were living in a two-bedroom apartment, and the lights got shut off in the middle of a game of Monopoly.</p>
+        <p>And I was still studying all of it, every single day. I had the visualizations down cold.</p>
+        <p>I'd walk past nickels on the sidewalk and scoff. "That's not going to get me anything." I did that for months.</p>
+        <p class="quiet">What I didn't know yet was that my body was voting no on everything I was asking for.</p>
+        <p>When that changed, things started to move. During COVID, broke and locked out of the courts I taught on, a former tennis client offered me her private court. Raquel and I live in that house now. The court out back is where I teach every week.</p>
+        <p>So when I send you a voice note about a money moment, or a decision that scares me, it's because I'm practicing this in my own life right now. You'll hear me do it in real time.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 04 MORNINGS ===================== -->
+<section class="mornings rule">
+  <div class="wrap">
+    <div class="grid">
+      <div class="rv">
+        <div class="eyebrow">What your phone looks like</div>
+        <h2>Imagine waking up <em>to these.</em></h2>
+        <p>Imagine having one place you come back to during the day that reminds your body it's safe to want more.</p>
+        <p>And that you're not the only one going there.</p>
+      </div>
+      <div>
+        <div class="notes pre" id="notes">
+          <div class="ncard"><div class="ic"><svg viewBox="0 0 200 205"><circle cx="100" cy="100" r="72" fill="none" stroke="#C8AF78" stroke-width="9"/><rect x="74" y="58" width="52" height="86" rx="26" fill="none" stroke="#E3CC96" stroke-width="10"/><circle cx="100" cy="84" r="16" fill="#E3CC96"/></svg></div><div><div class="t"><span>Good morning</span><span>6:58 AM</span></div><p>Ramon: Before you open your bank app today, put a hand on your chest and take three slow breaths with me. Then look. Just notice what your body does.</p></div></div>
+          <div class="ncard"><div class="ic"><svg viewBox="0 0 200 205"><circle cx="100" cy="100" r="72" fill="none" stroke="#C8AF78" stroke-width="9"/><rect x="74" y="58" width="52" height="86" rx="26" fill="none" stroke="#E3CC96" stroke-width="10"/><circle cx="100" cy="84" r="16" fill="#E3CC96"/></svg></div><div><div class="t"><span>Later that morning</span><span>10:41 AM</span></div><p>Ramon: Okay, something just happened at the club and I have to tell you about it.</p></div></div>
+          <div class="ncard"><div class="ic"><svg viewBox="0 0 200 205"><circle cx="100" cy="100" r="72" fill="none" stroke="#C8AF78" stroke-width="9"/><rect x="74" y="58" width="52" height="86" rx="26" fill="none" stroke="#E3CC96" stroke-width="10"/><circle cx="100" cy="84" r="16" fill="#E3CC96"/></svg></div><div><div class="t"><span>Afternoon</span><span>2:15 PM</span></div><p>Ramon: Quick one. If you're about to send an invoice or quote a price today, listen to this first.</p></div></div>
+          <div class="ncard"><div class="ic"><svg viewBox="0 0 200 205"><circle cx="100" cy="100" r="72" fill="none" stroke="#C8AF78" stroke-width="9"/><rect x="74" y="58" width="52" height="86" rx="26" fill="none" stroke="#E3CC96" stroke-width="10"/><circle cx="100" cy="84" r="16" fill="#E3CC96"/></svg></div><div><div class="t"><span>Before bed</span><span>9:30 PM</span></div><p>Ramon: What did you receive today? Big or small. A parking spot counts. Tell me.</p></div></div>
+        </div>
+        <p class="illus">Illustrative previews, not real messages</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 05 INSIDE ===================== -->
+<section class="inside alt rule">
+  <div class="wrap">
+    <div class="intro rv">
+      <div>
+        <div class="eyebrow">What's inside</div>
+        <h2 style="margin:0">Here's what we do together <em>in the circle.</em></h2>
+      </div>
+      <p>Small, daily and real. The body learns it's safe through repetition, one degree at a time, so that's how the whole thing is built.</p>
+    </div>
+    <div class="rows">
+      <div class="row rv"><span class="n">01</span><h3>The Morning Note<small>Every weekday</small></h3><p>A voice note from me. What I'm noticing, what happened yesterday, what I'm working through. Sometimes it's deep. Sometimes it's something ridiculous that happened on the pickleball court. It always comes from my actual life.</p></div>
+      <div class="row rv"><span class="n">02</span><h3>The Daily Practice<small>One small rep</small></h3><p>Each note comes with one thing to do. A 60-second reset before a money moment. A question to answer before bed. One bold move to make before lunch. They're small enough that you'll actually do them, and that's on purpose.</p></div>
+      <div class="row rv"><span class="n">03</span><h3>The Circle<small>Your new normal</small></h3><p>Members share their wins, their synchronicities, the price they finally said out loud, and the moment they caught themselves hitting the brakes. When the people around you treat more as normal, it gets a lot easier for your body to do the same.</p></div>
+      <div class="row rv"><span class="n">04</span><h3>The Live Class<small>Once a month</small></h3><p>A teaching and a guided practice with me on Zoom, plus a live Q&amp;A where you can bring what's actually going on in your life. The replays are inside if you can't make it.</p></div>
+      <div class="row rv"><span class="n">05</span><h3>The 30-Day Reset<small>Yours on day one</small></h3><p>The full self-paced 30-Day Subconscious Reset: 30 days of guided work that settles your nervous system, brings the beliefs underneath to the surface, and installs new ones. It's the same 30 days Beverly went through three months before she walked out of corporate.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 06 PROOF ===================== -->
+<section class="proof rule">
+  <div class="wrap rv">
+    <div class="eyebrow">From someone who did the Reset</div>
+    <p class="q">Three months after doing that work, I left the corporate world — and I didn't have a safety net.</p>
+    <div class="by">Beverly</div>
+    <p class="ctx">Every member starts with the same 30-Day Subconscious Reset.</p>
+  </div>
+</section>
+
+<!-- ===================== 07 FOR ===================== -->
+<section class="for alt rule">
+  <div class="wrap">
+    <div class="grid">
+      <div class="rv">
+        <div class="eyebrow">Is this you?</div>
+        <h2>The Inner Circle is <em>for you if…</em></h2>
+      </div>
+      <div class="rv">
+        <ul>
+          <li>You've visualized the life a thousand times, and you're still not living it.</li>
+          <li>You go quiet about your goals around certain people, and you've noticed.</li>
+          <li>You do better with a little every day than with a big burst once a year.</li>
+          <li>You'll actually do the 60 seconds, instead of just reading about them.</li>
+        </ul>
+        <p class="not"><b>And it's probably not for you</b> if you want the result without practicing anything, or you're looking for one more thing to read so you don't have to do the thing you already know how to do.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 08 OFFER ===================== -->
+<section class="offer rule" id="join">
+  <div class="wrap">
+    <div class="top rv">
+      <div class="eyebrow">You've been invited</div>
+      <h2>Come spend 14 days <em>in the circle.</em></h2>
+    </div>
+    <div class="offerbox">
+      <div class="card rv">
+        <div class="kind">The Inner Circle · 14 days</div>
+        <h3>Your trial</h3>
+        <div class="price"><b>$7</b><span>for your first 14 days</span></div>
+        <ul>
+          <li>A voice note from Ramon every weekday morning</li>
+          <li>A daily practice for your body</li>
+          <li>The circle: wins, synchronicities, and people who get it</li>
+          <li>The monthly live class and Q&amp;A</li>
+          <li>The 30-Day Subconscious Reset, unlocked on day one</li>
+        </ul>
+        <a class="btn block cta" href="https://creatingthroughenergy.thrivecart.com/inner-circle-trial/">I'm in for $7</a>
+        <span class="terms">Your first 14 days for $7. Then $47/month, renewing automatically unless you cancel. Cancel anytime.</span>
+      </div>
+      <div class="side rv">
+        <blockquote>"I was hesitant to join because of finances. I'm typically financially risk-averse."</blockquote>
+        <div class="by">Beverly</div>
+        <p>Listen to the notes. Do the practices. Share one thing you received.</p>
+        <p>Then see what your body does with fourteen days of more feeling normal.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 09 FAQ ===================== -->
+<section class="faq alt rule">
+  <div class="wrap">
+    <div class="grid">
+      <h2>A few things you might be <em>wondering.</em></h2>
+      <div>
+        <details><summary>What's the difference between this and the free WhatsApp community?</summary><p>The free community is where I share the occasional voice note and what's coming up. The Inner Circle is where the daily work happens: the morning notes, the practices, the live classes, the Reset, and a smaller circle of people doing it with you.</p></details>
+        <details><summary>How does the $7 trial work?</summary><p>You get your first 14 days inside for $7. After that, your membership renews at $47/month unless you cancel. Cancel before day 14 and you won't be charged the $47.</p></details>
+        <details><summary>Is Ramon actually in there?</summary><p>Yes. I record every note myself, from wherever I am that morning. Most days that's at home or out on the court.</p></details>
+        <details><summary>I've already done a lot of this work. Is this more of the same?</summary><p>You already know the ideas. That's the good news. The Inner Circle is where your body gets the reps, every day, until what you know is how you live.</p></details>
+        <details><summary>What if I'm busy?</summary><p>The notes are a few minutes long. Listen while you make coffee, do the practice, and get on with your day. Catch up whenever you like.</p></details>
+        <details><summary>Is this woo, or is it science?</summary><p>Both, on purpose. You'll hear me talk about energy, frequency and manifesting. You'll also hear how the nervous system learns what's safe, and why repetition is what changes it. They describe the same thing from two sides.</p></details>
+        <details><summary>Can I cancel?</summary><p>Anytime, in a couple of clicks. No calls, no guilt trips.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 10 FINAL ===================== -->
+<section class="final rule">
+  <div class="wrap">
+    <div class="notif" aria-hidden="true">
+      <div class="ic"><svg viewBox="0 0 200 205"><circle cx="100" cy="100" r="72" fill="none" stroke="#C8AF78" stroke-width="9"/><rect x="74" y="58" width="52" height="86" rx="26" fill="none" stroke="#E3CC96" stroke-width="10"/><circle cx="100" cy="84" r="16" fill="#E3CC96"/></svg></div>
+      <div><div class="t"><span>One new message</span><span>now</span></div><p>Ramon: I saved you a seat.</p></div>
+    </div>
+    <h2 class="rv">Your next level is going to need <em>some company.</em></h2>
+    <p class="rv">Come in for two weeks. Listen to the notes, do the practices, and tell us one thing you received. Let your body find out what it's like when more is normal.</p>
+    <div class="rv" style="margin-top:34px">
+      <a class="btn cta" href="https://creatingthroughenergy.thrivecart.com/inner-circle-trial/">I'm in for $7</a>
+      <span class="terms">Your first 14 days for $7. Then $47/month, renewing automatically unless you cancel. Cancel anytime.</span>
+    </div>
+    <p class="sig">See you in the circle.<br>Ramon</p>
+    <p class="ps"><b>P.S.</b> If your body just said "maybe later"… notice that. It's the same brake we work on inside. Seven dollars is a pretty safe place to practice saying yes.</p>
+
+    <footer>
+      <span>© 2026 Creating Through Energy · Ramon Osa · Wealth from Safety</span>
+      <span><a href="../privacy.html">Privacy</a><a href="../terms.html">Terms</a></span>
+    </footer>
+  </div>
+</section>
+
+<div class="stick" id="stick"><span>14 days in the circle · $7</span><a class="btn cta" href="https://creatingthroughenergy.thrivecart.com/inner-circle-trial/">Join</a></div>
+
+<script>
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // voice-note waveform
+  document.querySelectorAll('[data-wave]').forEach(function(w){
+    var h=[6,12,18,9,15,20,11,7,16,13,19,8,14,10,17,6,12,9];
+    h.forEach(function(v){var i=document.createElement('i');i.style.height=v+'px';w.appendChild(i);});
+  });
+
+  // scroll reveals
+  var rv=document.querySelectorAll('.rv');
+  if(!('IntersectionObserver' in window)||reduce){rv.forEach(function(e){e.classList.add('in')});}
+  else{
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.12});
+    rv.forEach(function(e){io.observe(e)});
+  }
+
+  // staggered chat + notification cards
+  function stagger(el,sel,gap){
+    if(!el)return;
+    var items=el.querySelectorAll(sel);
+    function run(){
+      el.classList.remove('pre');
+      items.forEach(function(it,i){it.style.transitionDelay=(i*gap)+'ms';});
+    }
+    if(reduce||!('IntersectionObserver' in window)){run();return;}
+    var o=new IntersectionObserver(function(es){if(es[0].isIntersecting){run();o.disconnect();}},{threshold:.3});
+    o.observe(el);
+  }
+  stagger(document.getElementById('chat1'),'.msg,.who',260);
+  stagger(document.getElementById('notes'),'.ncard',380);
+
+  // sticky mobile CTA: show after hero, hide near the offer
+  var stick=document.getElementById('stick'),hero=document.querySelector('.hero'),join=document.getElementById('join');
+  function onScroll(){
+    var y=window.scrollY,past=y>hero.offsetHeight*.8;
+    var jr=join.getBoundingClientRect(),atJoin=jr.top<window.innerHeight&&jr.bottom>0;
+    stick.classList.toggle('show',past&&!atJoin);
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+})();
+</script>
+</body>
+</html>
